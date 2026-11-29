@@ -5,10 +5,8 @@
 ### What I've been building
 
 - **[Budget AI](https://money.kyzed.com)**: an agentic budgeting assistant over a deterministic engine. Every number in model-written text is verified against the engine. It has live evals, prompt-injection canary tests, an autonomy dial with caps and undo, and an MCP server with OAuth 2.1.
-- **[GridForesight](https://gridforesight.com)**: electricity-system planning and forecasting, from my MSc work at the University of Calgary. As a core engineer I built its AI layer, including a Studio where Claude builds data apps through tools and runs them in a sandboxed QuickJS runtime.
-- **Dayforce**: next-generation payroll on .NET 8, GraphQL, and React microfrontends, plus an LLM agent that analyzes CI test failures and the team's agent-first development practice.
 
-The code for these is private. The pinned repositories below are public.
+Its code is private. The pinned repositories below are public.
 
 ### How I work with AI
 
