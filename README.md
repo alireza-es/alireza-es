@@ -5,8 +5,10 @@
 ### What I've been building
 
 - **[Budget AI](https://money.kyzed.com)**: an agentic budgeting assistant over a deterministic engine. Every number in model-written text is verified against the engine. It has live evals, prompt-injection canary tests, an autonomy dial with caps and undo, and an MCP server with OAuth 2.1.
+- **[Kyzed](https://kyzed.com)**: an AI agent for deals. You describe what you want in one sentence; it watches marketplace, home, car, stay, and job listings, scores each find with an LLM, and sends only the best ones. Python, React, Firebase, and Google Cloud.
+- **[Road Ready](https://rr.kyzed.com)**: co-built driving knowledge test practice for all ten Canadian provinces, with each province's official exam format, progress tracking, and an installable app. React, FastAPI, and PostgreSQL.
 
-Its code is private. The pinned repositories below are public.
+The code for these is private. The pinned repositories below are public.
 
 ### How I work with AI
 
