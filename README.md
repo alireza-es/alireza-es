@@ -1,6 +1,6 @@
 ## Hi, I'm Alireza
 
-**Lead Software Engineer, Applied AI**, in Calgary, Canada. I have 20+ years of experience building scalable systems and leading engineering teams. I now work where software architecture meets LLM products, mostly in domains where a wrong number matters: payroll, energy planning, and budgeting.
+**Senior Software Developer | Applied AI**, in Calgary, Canada. I have 20+ years of experience building scalable systems and leading engineering teams. I now work where software architecture meets LLM products, mostly in domains where a wrong number matters: payroll, energy planning, and budgeting.
 
 ### What I've been building
 
