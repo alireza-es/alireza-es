@@ -9,7 +9,7 @@
 - **[Toastmasters Dashboard](https://tm.kyzed.com)** (in active development): independent analytics for 12,500+ Toastmasters clubs, with an AI assistant. Rules questions are answered with RAG over nine official rulebooks and handbooks, and each answer links to the official page it came from. It also has a read-only MCP server. TypeScript, React, Node.js, SQLite, and Google Cloud.
 - **[Road Ready](https://rr.kyzed.com)**: co-built driving knowledge test practice for all ten Canadian provinces, with each province's official exam format, progress tracking, and an installable app. React, FastAPI, and PostgreSQL.
 
-The code for these is private. The pinned repositories below are public.
+The code for these is private.
 
 ### Evaluation engineering
 
